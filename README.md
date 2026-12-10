@@ -11,7 +11,7 @@ A one-page conversion sample with a clean, feminine, elevated aesthetic. Built a
 - "The Ritual" three-step product story
 - Ingredient list ("inside / never inside")
 - Results with study stats and testimonials
-- Offer box with price anchor, guarantee and payment marks
+- Offer box with price anchor, free shipping, guarantee and payment marks
 - FAQ accordion, email capture, footer with sample disclaimer
 
 ## Run locally
