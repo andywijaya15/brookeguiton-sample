@@ -2,6 +2,8 @@
 
 A one-page conversion sample with a clean, feminine, elevated aesthetic. Built as a white-label piece for designers and funnel builders to show clients.
 
+**Live:** https://brookeguiton-sample.ndik.workers.dev
+
 **Lightweight on purpose:** plain HTML, CSS and a little vanilla JS. No build step, no dependencies — a team can edit copy and prices directly in `index.html`.
 
 ## Sections
@@ -36,6 +38,14 @@ index.html   markup and copy
 styles.css   all styling and responsive rules
 script.js    sticky header, scroll reveals, FAQ, form validation
 img/         photography
+```
+
+## Deploy
+
+The live copy is a Cloudflare Worker serving the repo as static assets.
+
+```bash
+npx wrangler deploy
 ```
 
 ## Notes
